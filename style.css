@@ -1,0 +1,163 @@
+* {
+    margin: 0;
+    padding: 0;
+    font-family: Arial;
+}
+
+header {
+    background: #131921;
+    color: white;
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    padding: 12px;
+}
+
+.logo {
+    font-size: 24px;
+    font-weight: bold;
+    color: white;
+}
+
+.logo span {
+    color: #ff9900;
+}
+
+.by {
+    font-size: 11px;
+    color: #ff9900;
+    font-weight: normal;
+}
+
+.deliver {
+    font-size: 13px;
+}
+
+.search {
+    flex: 1;
+    display: flex;
+}
+
+.search select {
+    padding: 10px;
+    border: none;
+}
+
+.search input {
+    flex: 1;
+    padding: 10px;
+    border: none;
+}
+
+.search button {
+    background: #febd69;
+    padding: 10px 15px;
+    border: none;
+    cursor: pointer;
+}
+
+.nav {
+    font-size: 13px;
+}
+
+.menu {
+    background: #232f3e;
+    color: white;
+    display: flex;
+    gap: 20px;
+    padding: 10px 15px;
+    font-size: 14px;
+}
+
+.hero {
+    background: linear-gradient(#ff9900, #ffd814);
+    text-align: center;
+    padding: 60px 10px;
+}
+
+.hero h1 {
+    font-size: 38px;
+    margin-bottom: 10px;
+}
+
+.hero button {
+    background: #131921;
+    color: white;
+    border: none;
+    padding: 10px 25px;
+    margin-top: 15px;
+    border-radius: 20px;
+    cursor: pointer;
+}
+
+.heading {
+    padding: 20px 20px 0 20px;
+    background: #e3e6e6;
+}
+
+.products {
+    display: flex;
+    gap: 15px;
+    padding: 20px;
+    flex-wrap: wrap;
+    justify-content: center;
+    background: #e3e6e6;
+}
+
+.card {
+    background: white;
+    width: 250px;
+    padding: 15px;
+    text-align: center;
+    border-radius: 8px;
+}
+
+.card img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 5px;
+}
+
+.card h3 {
+    margin: 10px 0 5px;
+}
+
+.card button {
+    background: #ffd814;
+    border: none;
+    padding: 8px 15px;
+    border-radius: 20px;
+    margin-top: 10px;
+    cursor: pointer;
+}
+
+.star {
+    font-size: 13px;
+    color: green;
+}
+
+footer {
+    background: #131921;
+    color: white;
+    text-align: center;
+}
+
+.foot-top {
+    background: #37475a;
+    padding: 15px;
+}
+
+.foot-mid {
+    display: flex;
+    justify-content: space-around;
+    padding: 30px;
+    text-align: left;
+    line-height: 25px;
+}
+
+.foot-bottom {
+    padding: 20px;
+    line-height: 25px;
+    border-top: 1px solid #555;
+}
